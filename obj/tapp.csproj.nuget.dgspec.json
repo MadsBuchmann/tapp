@@ -1,0 +1,77 @@
+{
+  "format": 1,
+  "restore": {
+    "/Users/madsfrederiksen/Developer/tapp/tapp.csproj": {}
+  },
+  "projects": {
+    "/Users/madsfrederiksen/Developer/tapp/tapp.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/madsfrederiksen/Developer/tapp/tapp.csproj",
+        "projectName": "tapp",
+        "projectPath": "/Users/madsfrederiksen/Developer/tapp/tapp.csproj",
+        "packagesPath": "/Users/madsfrederiksen/.nuget/packages/",
+        "outputPath": "/Users/madsfrederiksen/Developer/tapp/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/madsfrederiksen/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.100"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "dependencies": {
+            "Microsoft.Extensions.DependencyInjection": {
+              "target": "Package",
+              "version": "[9.0.9, )"
+            },
+            "System.CommandLine": {
+              "target": "Package",
+              "version": "[2.0.0-rc.1.25451.107, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/9.0.101/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

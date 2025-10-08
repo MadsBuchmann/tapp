@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "hbrnFaC0UGs=",
+  "success": true,
+  "projectFilePath": "/Users/madsfrederiksen/Developer/tapp/tapp.csproj",
+  "expectedPackageFiles": [
+    "/Users/madsfrederiksen/.nuget/packages/microsoft.extensions.dependencyinjection/9.0.9/microsoft.extensions.dependencyinjection.9.0.9.nupkg.sha512",
+    "/Users/madsfrederiksen/.nuget/packages/microsoft.extensions.dependencyinjection.abstractions/9.0.9/microsoft.extensions.dependencyinjection.abstractions.9.0.9.nupkg.sha512",
+    "/Users/madsfrederiksen/.nuget/packages/system.commandline/2.0.0-rc.1.25451.107/system.commandline.2.0.0-rc.1.25451.107.nupkg.sha512"
+  ],
+  "logs": []
+}
