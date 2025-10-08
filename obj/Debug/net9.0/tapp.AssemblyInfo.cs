@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("tapp")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+fdd76ba70aec07487d25e7a9359c8621806666f5")]
 [assembly: System.Reflection.AssemblyProductAttribute("tapp")]
 [assembly: System.Reflection.AssemblyTitleAttribute("tapp")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
